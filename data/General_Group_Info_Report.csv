@@ -1,11 +1,8 @@
 OrgName,BookingName,ExpectedNumber,ActualNumber,ArrivalDate,ArrivalTime,DepartureDate,DepartureTime,AttendeeCategory
-R&R Otis Buchan,R&R Otis Buchan (Suite 221),3,,"Nov 25, 2026",12:00:00 AM,"Nov 27, 2026",11:59:59 PM,
-Buchan Family Thanksgiving Dinner,Buchan Family Thanksgiving Dinner,30,,"Nov 25, 2026",12:00:00 AM,"Nov 26, 2026",11:59:00 PM,
-R&R. Jason Buchan,R&R Jason Buchan (Grace Cottage),2,,"Nov 25, 2026",12:00:00 AM,"Nov 27, 2026",11:59:59 PM,
-Staff Reservations,R&R Kelly Richmond - Pastor Cottage,,,"Nov 25, 2026",2:00:00 PM,"Nov 27, 2026",10:00:00 AM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Nov 26, 2026",10:00:00 AM,"Nov 26, 2026",12:00:00 PM,
 R&R Bookings,Alexandria Fiore R&R,,,"Nov 27, 2026",12:00:00 PM,"Nov 29, 2026",12:00:00 PM,
 R&R Bookings,Pastor's Cottage- Steve Gallegos ,2,2,"Nov 30, 2026",12:00:00 AM,"Dec 2, 2026",11:59:59 PM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 1, 2026",7:00:00 PM,"Dec 1, 2026",9:00:00 PM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 3, 2026",10:00:00 AM,"Dec 3, 2026",12:00:00 PM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 8, 2026",7:00:00 PM,"Dec 8, 2026",9:00:00 PM,
+Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 10, 2026",10:00:00 AM,"Dec 10, 2026",12:00:00 PM,
