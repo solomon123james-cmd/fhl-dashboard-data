@@ -1,5 +1,4 @@
 OrgName,BookingName,ExpectedNumber,ActualNumber,ArrivalDate,ArrivalTime,DepartureDate,DepartureTime,AttendeeCategory
-R&R Bookings,Alexandria Fiore R&R,,,"Nov 27, 2026",12:00:00 PM,"Nov 29, 2026",12:00:00 PM,
 R&R Bookings,Pastor's Cottage- Steve Gallegos ,2,2,"Nov 30, 2026",12:00:00 AM,"Dec 2, 2026",11:59:59 PM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 1, 2026",7:00:00 PM,"Dec 1, 2026",9:00:00 PM,
 Women's Water Aerobics,Water Aerobics 2026,10,,"Dec 3, 2026",10:00:00 AM,"Dec 3, 2026",12:00:00 PM,
